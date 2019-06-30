@@ -35,3 +35,11 @@
 | parent_comment_id | integer   |                       |
 | content           | string    | not null              |
 
+##
+| column name | data type | details                |
+|-------------|-----------|------------------------|
+| id          | integer   |  not null, primary key |
+| author_id   | integer   | not null               |
+| profile_id  | integer   | not null               |
+| content     | string    | not null               |
+

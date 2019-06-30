@@ -23,8 +23,8 @@
 | column name         | data type | details                |
 |---------------------|-----------|------------------------|
 | id                  | integer   | not null, primary key  |
-| user_one            | integer   | not null, indexed             |
-| user_two            | integer   | not null, indexed               |
+| user_one            | integer   | not null, indexed, foreign key             |
+| user_two            | integer   | not null, indexed, foreign key               |
 | relationship_status | string    | not null               |
 
 ## comments
@@ -32,15 +32,15 @@
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
 | id                | integer   | not null, primary key |
-| post_id           | integer   |  not null, indexed             |
-| parent_comment_id | integer   |  indexed                   |
+| post_id           | integer   |  not null, indexed, foreign key             |
+| parent_comment_id | integer   |  indexed, foreign key                   |
 | content           | string    | not null              |
 
 ## posts
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |
-| author_id   | integer   | not null, indexed               |
-| profile_id  | integer   | not null, indexed               |
+| author_id   | integer   | not null, indexed, foreign key               |
+| profile_id  | integer   | not null, indexed, foreign key               |
 | content     | string    | not null               |
 

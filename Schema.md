@@ -26,3 +26,12 @@
 | user_two            | integer   | not null               |
 | relationship_status | string    | not null               |
 
+## comments
+
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| id                | integer   | not null, primary key |
+| post_id           | integer   |  not null             |
+| parent_comment_id | integer   |                       |
+| content           | string    | not null              |
+

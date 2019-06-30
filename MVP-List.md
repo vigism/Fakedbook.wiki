@@ -1,4 +1,5 @@
 # MVP List
+FakedBook is a clone of Facebook, giving users the ability to create profiles, friend other users, make posts and comment on posts.
 
 ## 1. Hosting on Heroku(07/03/2019)
 

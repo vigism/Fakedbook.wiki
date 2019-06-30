@@ -1,29 +1,28 @@
-#MVP List
+# MVP List
 
-##1. Hosting on Heroku(07/03/2019)
-***
-
-
-##2. Creating an account, Demo User (07/03/2019, 2 Days)
-***
+## 1. Hosting on Heroku(07/03/2019)
 
 
-##3. Profile Page
-***
+## 2. Creating an account, Demo User (07/03/2019, 2 Days)
 
 
-##4. Friend System
-***
+
+## 3. Profile Page
 
 
-##5. Posts and Comments
-***
+
+## 4. Friend System
 
 
-##6. News Feed
-***
+
+## 5. Posts and Comments
 
 
-##7. Production README
-***
+
+## 6. News Feed
+
+
+
+## 7. Production README
+
 

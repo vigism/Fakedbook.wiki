@@ -23,10 +23,13 @@
 
 
 ## 5. Posts and Comments
-
+* Logged in users can make posts on their own profile or friend's profiles
+*Logged in users can comment on posts
 
 
 ## 6. News Feed
+* Logged in users have a newsfeed
+* News Feed shows posts from all friends and themselves
 
 
 

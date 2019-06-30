@@ -6,3 +6,4 @@ FakedBook is a clone of Facebook, giving users the ability to create profiles, f
 * [MVP List](https://github.com/vigism/Fakedbook/wiki/MVP-List)
 * [Schema](https://github.com/vigism/Fakedbook/wiki/Schema)
 * [Sample State](https://github.com/vigism/Fakedbook/wiki/Sample-State)
+* [Backend Routes](https://github.com/vigism/Fakedbook/wiki/Backend-Routes)

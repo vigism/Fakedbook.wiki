@@ -11,29 +11,29 @@ FakedBook is a clone of Facebook, giving users the ability to create profiles, f
 
 
 
-## 3. Profile Page
+## 3. Profile Page (07/05/2019, 2 Days)
 * Each user has a profile page
 * Profile page will display user's information and all associated information(posts, pictures, friends)
 
 
-## 4. Friend System
+## 4. Friend System (07/07/2019, 2 Days)
 * Logged in users can send/receive friend requests
 * Logged in users can accept/deny requests
 * Logged in users can remove previously accepted friends
 
 
 
-## 5. Posts and Comments
+## 5. Posts and Comments (07/09/2019, 2 Days)
 * Logged in users can make posts on their own profile or friend's profiles
 *Logged in users can comment on posts
 
 
-## 6. News Feed
+## 6. News Feed (07/11/2019, 1.5 Days)
 * Logged in users have a newsfeed
 * News Feed shows posts from all friends and themselves
 
 
 
-## 7. Production README
+## 7. Production README (07/12/2019, 0.5 Days)
 
 

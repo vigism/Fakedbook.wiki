@@ -35,6 +35,20 @@
             relationship_status: "request_pending"
          }
       }
+      posts: {
+         1: {
+            id: 1,
+            author_id: 1,
+            profile_id: 1,
+            content: "Hello this is my first post"
+         },
+         2: {
+            id: 2,
+            author_id: 1,
+            profile_id: 2,
+            content: "Hello Yang"
+         }
+      }
 
            
             

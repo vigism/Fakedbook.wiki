@@ -14,5 +14,14 @@
             workplace: "App Academy",
             hometown: "",
             relationship: ""
+         },
+      friends: {
+         1: {
+            id: 1,
+            user_one: 1,
+            user_two: 2,
+            relationship_status: "request_pending"
          }
+
+           
             

@@ -5,8 +5,8 @@
       users: {
          1: {
             id: 1,
-            first_name: "Rushil",
-            last_name: "Vig",
+            firstName: "Rushil",
+            lastName: "Vig",
             email: "rushilvig@gmail.com",
             bio: "",
             birthday: "September 5th, 1968",
@@ -17,8 +17,8 @@
          },
          2: {
             id: 2,
-            first_name: "yang",
-            last_name: "pengfei",
+            firstName: "yang",
+            lastName: "pengfei",
             email: "yangtheman@gmail.com",
             bio: "",
             birthday: "January 16th, 1987",
@@ -30,42 +30,42 @@
       friends: {
          1: {
             id: 1,
-            user_one: 1,
-            user_two: 2,
-            relationship_status: "request_pending"
+            userOne: 1,
+            userTwo: 2,
+            relationshipStatus: "request_pending"
          }
       }
       posts: {
          1: {
             id: 1,
-            author_id: 1,
-            profile_id: 1,
+            authorId: 1,
+            profileId: 1,
             content: "Hello this is my first post"
          },
          2: {
             id: 2,
-            author_id: 1,
-            profile_id: 2,
+            authorId: 1,
+            profileId: 2,
             content: "Hello Yang"
          }
       },
       comments: {
          1: {
             id: 1,
-            post_id: 2,
-            parent_comment_id: null,
+            postId: 2,
+            parentCommentId: null,
             content: "Stop posting on my profile"
          },
          2: {
             id: 2,
-            post_id: 2,
-            parent_comment_id: 1,
+            postId: 2,
+            parentCommentId: 1,
             content: "Ok"
          }
       }
    },
    session: {
-      current_user: 2
+      currentUser: 2
    },
    ui: {
       loading: false

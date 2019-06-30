@@ -24,4 +24,6 @@
 * `DELETE /api/comments/:comment_id`- delete a comment
 
 ### `friends`
-* `POST /api/
+* `POST /api/friends`- add a new friendship
+* `DELETE /api/friends/:id`- delete a friendship
+

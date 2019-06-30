@@ -48,7 +48,23 @@
             profile_id: 2,
             content: "Hello Yang"
          }
+      },
+      comments: {
+         1: {
+            id: 1,
+            post_id: 2,
+            parent_comment_id: null,
+            content: "Stop posting on my profile"
+         },
+         2: {
+            id: 2,
+            post_id: 2,
+            parent_comment_id: 1,
+            content: "Ok"
+         }
       }
+   }
+
 
            
             

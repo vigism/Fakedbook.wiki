@@ -35,7 +35,7 @@
 | parent_comment_id | integer   |  indexed                   |
 | content           | string    | not null              |
 
-##
+## posts
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |

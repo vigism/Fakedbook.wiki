@@ -22,3 +22,6 @@
 ### `comments`
 * `POST /api/posts/:post_id/comments`- create a comment on a post
 * `DELETE /api/comments/:comment_id`- delete a comment
+
+### `friends`
+* `POST /api/

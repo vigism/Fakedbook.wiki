@@ -1,5 +1,7 @@
 Welcome to the Fakedbook wiki!
 
+FakedBook is a clone of Facebook, giving users the ability to create profiles, friend other users, make posts and comment on posts.
+
 * [FakedBook](https://github.com/vigism/Fakedbook/wiki)
 * [MVP List](https://github.com/vigism/Fakedbook/wiki/MVP-List)
 * [Schema](https://github.com/vigism/Fakedbook/wiki/Schema)

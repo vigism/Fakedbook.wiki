@@ -15,6 +15,18 @@
             hometown: "",
             relationship: ""
          },
+         2: {
+            id: 2,
+            first_name: "yang",
+            last_name: "pengfei",
+            email: "yangtheman@gmail.com",
+            bio: "",
+            birthday: "January 16th, 1987",
+            location: "San Fransisco",
+            workplace: "Github",
+            hometown: "",
+            relationship: "Married"
+         },
       friends: {
          1: {
             id: 1,
@@ -22,6 +34,7 @@
             user_two: 2,
             relationship_status: "request_pending"
          }
+      }
 
            
             

@@ -63,6 +63,15 @@
             content: "Ok"
          }
       }
+   },
+   session: {
+      current_user: 2
+   },
+   ui: {
+      loading: false
+   },
+   errors: {
+      user: "Incorrect Password"
    }
 }
 

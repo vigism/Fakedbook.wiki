@@ -23,8 +23,8 @@
 | column name         | data type | details                |
 |---------------------|-----------|------------------------|
 | id                  | integer   | not null, primary key  |
-| user_one            | integer   | not null, indexed, foreign key             |
-| user_two            | integer   | not null, indexed, foreign key               |
+| user_one_id            | integer   | not null, indexed, foreign key             |
+| user_two_id            | integer   | not null, indexed, foreign key               |
 | relationship_status | string    | not null               |
 
 ## comments

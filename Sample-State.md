@@ -32,7 +32,7 @@
             id: 1,
             userOne: 1,
             userTwo: 2,
-            relationshipStatus: "request_pending"
+            relationshipStatus: true
          }
       }
       posts: {

@@ -18,6 +18,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* user has_many posts
+* user has_many friends
+
 ## friends
 
 | column name         | data type | details                |
@@ -25,7 +28,10 @@
 | id                  | integer   | not null, primary key  |
 | user_one_id            | integer   | not null, indexed, foreign key             |
 | user_two_id            | integer   | not null, indexed, foreign key               |
-| relationship_status | string    | not null               |
+| relationship_status | boolean    | not null               |
+
+* friend belongs_to user_one(receiver)
+* friend belongs_to user_two(sender)
 
 ## comments
 
@@ -36,6 +42,9 @@
 | parent_comment_id | integer   |  indexed, foreign key                   |
 | content           | string    | not null              |
 
+* comment belongs_to a post
+* comment can belong to a parent comment
+
 ## posts
 | column name | data type | details                |
 |-------------|-----------|------------------------|
@@ -44,3 +53,6 @@
 | profile_id  | integer   | not null, indexed, foreign key               |
 | content     | string    | not null               |
 
+* post belongs_to a author(user)
+* post belongs_to a profile(user)
+* post has_many comments

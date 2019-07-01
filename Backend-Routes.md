@@ -25,5 +25,6 @@
 
 ### `friends`
 * `POST /api/friends`- add a new friendship
+* `PATCH /api/friends/:id` - changes relationship status
 * `DELETE /api/friends/:id`- delete a friendship
 

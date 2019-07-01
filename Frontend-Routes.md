@@ -17,8 +17,5 @@
 * `/login`
   * Login Form
 
-* `/newsfeed`
-  * NewsFeed Component
-
 * `users/:id`
   * User Profile Page

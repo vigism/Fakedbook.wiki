@@ -1,7 +1,7 @@
 # Database Schema
 
 ## users
-| column name    | data type | details                   |
+| Column Name    | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | first_name        | string    | not null, indexed         |
@@ -23,7 +23,7 @@
 
 ## friends
 
-| column name         | data type | details                |
+| Column Name    | Data Type | Details                   |
 |---------------------|-----------|------------------------|
 | id                  | integer   | not null, primary key  |
 | user_one_id            | integer   | not null, indexed, foreign key             |
@@ -35,7 +35,7 @@
 
 ## comments
 
-| column name       | data type | details               |
+| Column Name    | Data Type | Details                   |
 |-------------------|-----------|-----------------------|
 | id                | integer   | not null, primary key |
 | post_id           | integer   |  not null, indexed, foreign key             |
@@ -46,7 +46,7 @@
 * comment can belong to a parent comment
 
 ## posts
-| column name | data type | details                |
+| Column Name    | Data Type | Details                   |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |
 | author_id   | integer   | not null, indexed, foreign key               |

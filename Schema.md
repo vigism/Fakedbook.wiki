@@ -21,7 +21,7 @@
 * user has_many posts
 * user has_many friends
 
-## friends
+## `friends`
 
 | Column Name    | Data Type | Details                   |
 |---------------------|-----------|------------------------|
@@ -33,7 +33,7 @@
 * friend belongs_to user_one(receiver)
 * friend belongs_to user_two(sender)
 
-## comments
+## `comments`
 
 | Column Name    | Data Type | Details                   |
 |-------------------|-----------|-----------------------|
@@ -45,7 +45,7 @@
 * comment belongs_to a post
 * comment can belong to a parent comment
 
-## posts
+## `posts`
 | Column Name    | Data Type | Details                   |
 |-------------|-----------|------------------------|
 | `id`          | integer   |  not null, primary key |

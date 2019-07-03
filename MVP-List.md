@@ -24,7 +24,7 @@ FakedBook is a clone of Facebook, giving users the ability to create profiles, f
 
 ## 5. Posts(07/09/2019, 1 Days)
 * Logged in users can make posts on their own profile or friend's profiles
-*Logged in users can comment on posts
+* Logged in users can comment on posts
 
 ## 6. Comments(07/10/2019, 1 Day)
 * Logged in users can make comments on posts
